@@ -6,6 +6,8 @@ Unlike simple "chat with PDF" apps, this tool exposes the knobs and levers of a 
 
 > **Note:** This project allows you to run a full RAG pipeline **100% locally** using Ollama. No API keys or cloud subscriptions are required.
 
+<img width="1897" height="826" alt="image" src="https://github.com/user-attachments/assets/235c704e-606c-4ab5-b358-1389965d3265" />
+
 ## 🚀 Key Features
 
 ### 🔧 Core Mechanics
